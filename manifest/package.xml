@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+	<types>
+		<members>UG_SafeDML</members>
+		<members>UG_SafeDMLTest</members>
+		<members>UG_TestFactory</members>
+		<name>ApexClass</name>
+	</types>
+	<types>
+		<members>SafeDML_Errors__c.Action__c</members>
+		<members>SafeDML_Errors__c.Cause__c</members>
+		<members>SafeDML_Errors__c.Date_Time_Hour__c</members>
+		<members>SafeDML_Errors__c.Date_Time__c</members>
+		<members>SafeDML_Errors__c.Error_Description__c</members>
+		<members>SafeDML_Errors__c.Error_Message__c</members>
+		<members>SafeDML_Errors__c.Object__c</members>
+		<members>SafeDML_Errors__c.Raw_Error_Message__c</members>
+		<members>SafeDML_Errors__c.Record_Id__c</members>
+		<members>SafeDML_Errors__c.Source__c</members>
+		<name>CustomField</name>
+	</types>
+	<types>
+		<members>SafeDML_Errors__c</members>
+		<name>CustomObject</name>
+	</types>
+	<types>
+		<members>SafeDML_Errors__c-SafeDML Errors Layout</members>
+		<name>Layout</name>
+	</types>
+	<types>
+		<members>SafeDML_Admin</members>
+		<members>SafeDML_User</members>
+		<name>PermissionSet</name>
+	</types>
+	<version>64.0</version>
+</Package>
