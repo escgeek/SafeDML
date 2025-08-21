@@ -62,18 +62,21 @@ UG_SafeDML.source('CPQ_Flow_GenerateAmendmentQuote.generateAmendmentQuote')
    ```  
 
 2. **Deploy to your Salesforce sandbox**  
-   - Use **SFDX** or your preferred deployment tool (e.g., GitHub Actions, Copado, Gearset).  
+   - Use the included `package.xml` file located in the `manifest/` folder.  
    - Example with SFDX:  
      ```bash
-     sfdx force:source:deploy -p force-app/main/default/classes/UG_SafeDML.cls
-     sfdx force:source:deploy -p force-app/main/default/classes/UG_SafeDMLTest.cls
+     sfdx force:source:deploy -x manifest/package.xml -u <yourSandboxAlias>
+     ```  
+   - Or with ANT:  
+     ```bash
+     ant deployCode -Dsf.username=<yourSandboxUser> -Dsf.password=<yourPassword>
      ```  
 
 3. **Run Apex tests**  
    - Make sure the included test class (`UG_UtilityClassTest`) runs successfully in your sandbox.  
 
-4. **Promote to production**  
-   - Once validated in sandbox, deploy to your production org through **Change Sets** or **SFDX**.  
+4. **Promote to Production**  
+   - Use your preferred deployment tool (e.g., Change Sets, Copado, Gearset) to promote to Production. 
 
 ### Usage Notes  
 - Always install and validate in **sandbox** first.  
